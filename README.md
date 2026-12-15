@@ -1,9 +1,9 @@
 ## Hi there ！👋 I am Furia!
 
 <!-- year-progress:start -->
-⏳ Year progress: { ████████████████████████████░░ } 95.21%
+⏳ Year progress: { ████████████████████████████░░ } 95.50%
 
-⏰ Updated on Mon, 14 Dec 2026 12:10:35 GMT
+⏰ Updated on Tue, 15 Dec 2026 13:39:26 GMT
 <!-- year-progress:end -->
 
 <!-- 第一部分：图标保持居中 -->
